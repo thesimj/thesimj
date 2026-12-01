@@ -1,22 +1,16 @@
 # Nick Bubelich
 
-![Agentic product engineer: FlyETA and TankOver](banner.jpg)
+![Micro software factories: FlyETA and TankOver](banner.jpg)
 
-**Agentic product engineer, Vienna.** For the last 8 months, I have built real products with AI coding agents, running several agents at once on production code. FlyETA went from first commit to both app stores in 11 weeks.
+Senior Software Engineer at [norika](https://norika.com/en), the company behind karriere.at, hokify and jobs.at. I work in product engineering, in Vienna.
 
-### How I work
+In my free time, I build my own micro software factories that make mobile apps: FlyETA and TankOver.
 
-My setup came out of continuous learning, and it got simpler along the way: **Specification -> Development -> Verification**.
+### How the factory works
 
-- **Specification:** the rules and feature specs that every agent reads before it writes any code.
-- **Development:** several agents at once on production code.
-- **Verification:** automated gates with tests, coverage floors and checks. Every change passes them before it ships. Whatever fails goes back into the spec, so the next run starts from more.
+I write the specs and rules. Several AI coding agents build from them at the same time. Tests and checks decide what ships, and whatever fails goes back into the spec. The harness is my own. The agents and models inside it change as better ones come out. Two of my MCP servers are open source, listed below.
 
-The harness behind it is my own: skills, rules, tools and quality gates. The agents and models inside it change as better ones come out. Two of my MCP servers are open source, listed below.
-
-18+ years in software and SysOps/DevOps. I have led and hired engineering teams, and I work best inside one. MSc (Magister) in Computer Science.
-
-*Every few months, the agents can do more. I bring that into the team and ship it.*
+18+ years in software and DevOps. MSc in Computer Science.
 
 ### Products
 
